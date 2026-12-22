@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Node / Frontend UI
+node_modules/
+ui/node_modules/
+ui/dist/
+dist/
+.vite/
+
+# Logs
+*.log
+
+# Local runtime database & speech models
+models/antigravity.db
+models/antigravity.db-*
+models/vosk-model-*
+models/vosk-model.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
